@@ -4,17 +4,20 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Сайдуллаев Жавлонбек - Персональный сайт</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
   </head>
   <body>
 
 <!-- шапка сайта -->
-<header id="top">
-  <h1>Сайдуллаев Жавлонбек</h1>
-  <p>Студент. Начинаю изучать фронтенд-разработку.</p>
-  <img src="images/images.jpg" alt="Портрет Жавлонбека Сайдуллаева" width="200">
+<header id="top" class="page-container">
+  <h1 class="site-titel">Сайдуллаев Жавлонбек</h1>
+  <p class="intro">Студент. Начинаю изучать фронтенд-разработку.</p>
+  <img class="profile-photo" src="images/images.jpg" alt="Портрет Жавлонбека Сайдуллаева" width="200">
 
   <!-- навигационный панель -->
-  <nav>
+  <nav class="site-nav">
 
     <ul>
       <li><a href="#about">Обо мне</a></li>
@@ -28,14 +31,14 @@
 </header>
 
 <!-- Основное содержание страницы -->
-<main>
-    <section id="about">
+<main class="page-container">
+    <section id="about" class="card">
       <h2>Обо мне</h2>
       <p>Я учусь в университете АФ НИТУ МИСиС и интересуюсь веб-технологиями.</p>
       <p>В свободное время люблю фотографировать и читать.</p>
     </section>
 
-  <section id="learning">
+  <section id="learning" class="card">
       <h2>Что я изучаю</h2>
       <ul>
         <li>HTML — создаю структуру страницы.</li>
@@ -45,7 +48,7 @@
   </section>
 
 
-  <section id="projects">
+  <section id="projects" class="card">
       <h2>Мои проекты</h2>
       <ul>
         <li>Персональный сайт — первая версия на HTML.</li>
@@ -53,7 +56,7 @@
       </ul>
   </section>
 
-  <section id="plan">
+  <section id="plan" class="card">
       <h2>План развития</h2>
       <ol>
         <li>Создать содержание персонального сайта.</li>
@@ -65,7 +68,7 @@
 
 </main>
 
-<footer>
+<footer class="page-container site-footer">
     <h2>Контакты</h2>
     <p>
       Учебный контакт:
